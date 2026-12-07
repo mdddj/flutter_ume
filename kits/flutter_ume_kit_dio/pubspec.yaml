@@ -1,6 +1,6 @@
 name: flutter_ume_kit_dio_plus
 description: Dio kit for flutter_ume.
-version: 5.2.2
+version: 5.3.0
 homepage: https://github.com/mdddj/flutter_ume
 repository: https://github.com/mdddj/flutter_ume
 
@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_ume_plus: "<=5.2.0"
+  flutter_ume_plus: ">=5.0.0 <6.0.0"
   dio: ^5.9.2
 
 dev_dependencies:
