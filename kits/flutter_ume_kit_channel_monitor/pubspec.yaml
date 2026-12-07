@@ -14,5 +14,7 @@ dependencies:
   rxdart: ^0.28.0
 
 dev_dependencies:
+  flutter_test:
+    sdk: flutter
   flutter_lints: ^6.0.0
 
